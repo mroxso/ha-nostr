@@ -45,6 +45,10 @@ The **Nostr relays** device has a *Relays connected* diagnostic sensor. Its `rel
 
 ### HACS (recommended)
 
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=mroxso&repository=ha-nostr&category=integration)
+
+Click the badge above, then install **Nostr** and restart Home Assistant. Or add the repository by hand:
+
 1. In HACS, open the menu (⋮) → **Custom repositories**.
 2. Add `https://github.com/mroxso/ha-nostr` with the category **Integration**.
 3. Search for **Nostr**, install it and restart Home Assistant.
@@ -55,6 +59,10 @@ The **Nostr relays** device has a *Relays connected* diagnostic sensor. Its `rel
 2. Restart Home Assistant.
 
 ## Configuration
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=nostr)
+
+Click the badge above to jump straight to step 2, or:
 
 1. Go to **Settings → Devices & services → Add integration** and pick **Nostr**.
 2. Choose the relays (defaults: `relay.damus.io`, `nos.lol`, `relay.primal.net`) and the update interval.
