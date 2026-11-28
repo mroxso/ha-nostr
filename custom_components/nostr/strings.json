@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Nostr",
+        "description": "Choose the relays to read from. After setup, add npubs with the **Add npub** button on the integration page.",
+        "data": {
+          "relays": "Relays",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "relays": "WebSocket URLs of the relays to read from (wss://…). More relays give more complete stats.",
+          "scan_interval": "How often to re-count today's events, in minutes."
+        }
+      }
+    },
+    "error": {
+      "invalid_relay": "Relay URLs must start with ws:// or wss://.",
+      "no_relays": "Add at least one relay."
+    },
+    "abort": {
+      "single_instance_allowed": "Nostr is already configured. Add npubs or change relays on the existing entry."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Relays",
+        "data": {
+          "relays": "Relays",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "relays": "WebSocket URLs of the relays to read from (wss://…). More relays give more complete stats.",
+          "scan_interval": "How often to re-count today's events, in minutes."
+        }
+      }
+    },
+    "error": {
+      "invalid_relay": "Relay URLs must start with ws:// or wss://.",
+      "no_relays": "Add at least one relay."
+    }
+  },
+  "config_subentries": {
+    "npub": {
+      "initiate_flow": {
+        "user": "Add npub"
+      },
+      "entry_type": "npub",
+      "step": {
+        "user": {
+          "title": "Add npub",
+          "description": "Enter the public key to track. npub, nprofile and hex keys are accepted. Never enter a private key (nsec).",
+          "data": {
+            "npub": "Public key",
+            "name": "Name"
+          },
+          "data_description": {
+            "npub": "For example npub1…",
+            "name": "Optional. Leave empty to use the name from the Nostr profile."
+          }
+        }
+      },
+      "error": {
+        "invalid_npub": "This is not a valid npub, nprofile or hex public key."
+      },
+      "abort": {
+        "already_configured": "This npub is already being tracked."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "posts_today": {
+        "name": "Posts today"
+      },
+      "comments_today": {
+        "name": "Comments today"
+      },
+      "likes_received_today": {
+        "name": "Likes received today"
+      },
+      "reposts_received_today": {
+        "name": "Reposts received today"
+      },
+      "mentions_received_today": {
+        "name": "Mentions received today"
+      },
+      "zaps_received_today": {
+        "name": "Zaps received today"
+      },
+      "zap_count_today": {
+        "name": "Zap count today"
+      },
+      "zaps_sent_today": {
+        "name": "Zaps sent today"
+      },
+      "reactions_given_today": {
+        "name": "Reactions given today"
+      },
+      "reposts_given_today": {
+        "name": "Reposts given today"
+      },
+      "following": {
+        "name": "Following"
+      },
+      "last_note": {
+        "name": "Last note"
+      },
+      "relays_connected": {
+        "name": "Relays connected"
+      }
+    }
+  },
+  "exceptions": {
+    "all_relays_failed": {
+      "message": "No relay could be reached: {errors}"
+    }
+  }
+}

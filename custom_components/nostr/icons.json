@@ -1,0 +1,45 @@
+{
+  "entity": {
+    "sensor": {
+      "posts_today": {
+        "default": "mdi:note-text-outline"
+      },
+      "comments_today": {
+        "default": "mdi:comment-outline"
+      },
+      "likes_received_today": {
+        "default": "mdi:heart-outline"
+      },
+      "reposts_received_today": {
+        "default": "mdi:repeat-variant"
+      },
+      "mentions_received_today": {
+        "default": "mdi:at"
+      },
+      "zaps_received_today": {
+        "default": "mdi:lightning-bolt"
+      },
+      "zap_count_today": {
+        "default": "mdi:lightning-bolt-outline"
+      },
+      "zaps_sent_today": {
+        "default": "mdi:lightning-bolt-circle"
+      },
+      "reactions_given_today": {
+        "default": "mdi:emoticon-outline"
+      },
+      "reposts_given_today": {
+        "default": "mdi:repeat"
+      },
+      "following": {
+        "default": "mdi:account-multiple-outline"
+      },
+      "last_note": {
+        "default": "mdi:clock-outline"
+      },
+      "relays_connected": {
+        "default": "mdi:access-point-network"
+      }
+    }
+  }
+}
