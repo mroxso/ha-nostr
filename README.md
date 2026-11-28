@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="custom_components/nostr/brand/dark_logo.png">
+    <img src="custom_components/nostr/brand/logo.png" alt="Nostr" height="96">
+  </picture>
+</p>
+
 # Nostr for Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
@@ -121,3 +128,5 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the develo
 ## License
 
 [MIT](LICENSE)
+
+The Nostr logo and icon are by [Andrea Nicolini (Bembureda)](https://github.com/mbarulli/nostr-logo), released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

@@ -25,6 +25,8 @@ custom_components/nostr/
   bolt11.py        Amount extraction from a BOLT11 invoice's human-readable part
   strings.json     Source of UI strings (keep translations/en.json identical)
   icons.json       Entity icons
+  brand/           Integration icon/logo shown by HA (2026.3+) and HACS. From
+                   github.com/mbarulli/nostr-logo (CC0), rendered from the SVGs.
 tests/             pytest-homeassistant-custom-component tests
 ```
 
